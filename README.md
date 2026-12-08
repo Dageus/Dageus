@@ -2,7 +2,7 @@
 
 **Software & Platform Engineer** | MSc in Computer Science & Engineering @ Instituto Superior Técnico (IST)  
 
-**Researcher** @ INESC-ID | Distributed Systems, Security & Web3
+Previously a **Researcher** @ INESC-ID | Distributed Systems, Security & Web3
 
 ### What I’m Up To
 
