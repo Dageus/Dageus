@@ -2,14 +2,16 @@
 
 **Software & Platform Engineer** | MSc in Computer Science & Engineering @ Instituto Superior Técnico (IST)  
 
-Previously a **Researcher** @ INESC-ID | Distributed Systems, Security & Web3
+**Open Source Contributor** | Rust, Go, Python
+
+Ex-**Researcher** @ INESC-ID | Distributed Systems, Security & Web3
 
 ### What I’m Up To
 
-- **Research:** Author of [DRIFT](https://github.com/Dageus/DRIFT), my MSc thesis protocol tackling decentralized reputation and trust computation on Ethereum.
-- **Infrastructure & Homelab:** Treating my home network like production. Running bare-metal hypervisors on Proxmox provisioned via Terraform and Ansible, with declarative setups running on [NixOS](https://github.com/Dageus/nix-config).
-- **Car Specs API:** Building a unified vehicle data convergence pipeline & API in Python (FastAPI + BeautifulSoup + Scrapy).
-- **MAL CLI:** Writing a terminal-first anime manager in Go.
+- **Open-Source Software**: Contributing to [iggy]() and [open-telemetry]().
+- **Infrastructure & Homelab:** Treating my home network like production. Running Proxmox provisioned via Terraform and Ansible, with monitoring and backups: [https://github.com/Dageus/homelab](https://github.com/Dageus/homelab).
+- **Specfold:** Building a unified vehicle convergence model using an ELT pipeline & API in Python (FastAPI + BeautifulSoup + Scrapy).
+- **Ex-Research:** Author of [DRIFT](https://github.com/Dageus/DRIFT), my MSc thesis protocol tackling decentralized reputation and trust computation on Ethereum.
 
 ### Beyond the Terminal
 
