@@ -13,20 +13,6 @@ Ex-**Researcher** @ INESC-ID | Distributed Systems, Security & Web3
 - **Specfold:** Building a unified vehicle convergence model using an ELT pipeline & API in Python (FastAPI + BeautifulSoup + Scrapy).
 - **Ex-Research:** Author of [DRIFT](https://github.com/Dageus/DRIFT), my MSc thesis protocol tackling decentralized reputation and trust computation on Ethereum.
 
-<!-- oss:start -->
-### Open Source
-
-My pull requests to open-source projects, most relevant first:
-
-- **[opentelemetry-python](https://github.com/open-telemetry/opentelemetry-python)**: OTLP retry hints, sampler hex validation ([#5945](https://github.com/open-telemetry/opentelemetry-python/pull/5945) merged, [#6047](https://github.com/open-telemetry/opentelemetry-python/pull/6047) merged)
-- **[openbao](https://github.com/openbao/openbao)**: Prometheus build_info metric ([#4420](https://github.com/openbao/openbao/pull/4420) merged)
-- **[diesel](https://github.com/diesel-rs/diesel)**: ON CONFLICT DO SELECT for Postgres ([#5411](https://github.com/diesel-rs/diesel/pull/5411) in review)
-- **[sqlx](https://github.com/transact-rs/sqlx)**: lock migrations for concurrent runs ([#4520](https://github.com/transact-rs/sqlx/pull/4520) in review)
-- **[iggy](https://github.com/apache/iggy)**: reject port 0 in connection strings ([#4846](https://github.com/apache/iggy/pull/4846) merged, [#4941](https://github.com/apache/iggy/pull/4941) merged, [#5391](https://github.com/apache/iggy/pull/5391) in review)
-
-**All 13 PRs across 10 repos (8 merged):** [dageus.me/open-source](https://dageus.me/open-source/)
-<!-- oss:end -->
-
 ### Beyond the Terminal
 
 - Playing the **piano** for the last 9 years and counting.
